@@ -4,17 +4,30 @@ pipeline {
     stages {
         stage('Build') {
             steps {
-                echo 'Building..'
+                script {
+                    Sh  """
+                        echo "Building"
+                        """
+                }
+                
             }
         }
         stage('Test') {
             steps {
-                echo 'Testing..'
+                 script {
+                    Sh  """
+                        echo "Testing"
+                        """
+                }
             }
         }
         stage('Deploy') {
             steps {
-                echo 'Deploying....'
+                 script {
+                    Sh  """
+                        echo "Deploying"
+                        """
+                }
             }
         }
     }
