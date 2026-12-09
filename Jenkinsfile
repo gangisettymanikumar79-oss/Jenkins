@@ -7,7 +7,7 @@ pipeline {
                 script {
                     Sh  """
                         echo "Building"
-                        """
+                    """
                 }
                 
             }
@@ -17,7 +17,7 @@ pipeline {
                  script {
                     Sh  """
                         echo "Testing"
-                        """
+                    """
                 }
             }
         }
@@ -26,7 +26,7 @@ pipeline {
                  script {
                     Sh  """
                         echo "Deploying"
-                        """
+                    """
                 }
             }
         }
