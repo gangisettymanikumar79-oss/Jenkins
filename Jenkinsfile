@@ -5,17 +5,16 @@ pipeline {
         stage('Build') {
             steps {
                 script {
-                    Sh  """
+                    sh """
                         echo "Building"
                     """
                 }
-                
             }
         }
         stage('Test') {
             steps {
-                 script {
-                    Sh  """
+                script {
+                    sh """
                         echo "Testing"
                     """
                 }
@@ -23,8 +22,8 @@ pipeline {
         }
         stage('Deploy') {
             steps {
-                 script {
-                    Sh  """
+                script {
+                    sh """
                         echo "Deploying"
                     """
                 }
