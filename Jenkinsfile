@@ -1,5 +1,12 @@
 pipeline {
-    agent any
+    agent {
+        node {
+            label 'ROBOSHOP'
+        }
+    }
+     environment { 
+        COURSE = 'jenkins'
+    }
 
     stages {
         stage('Build') {
@@ -7,6 +14,7 @@ pipeline {
                 script {
                     sh """
                         echo "Building"
+                        echo "COURSE is:${COURSE}"
                     """
                 }
             }
