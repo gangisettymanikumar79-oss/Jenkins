@@ -6,6 +6,7 @@ pipeline {
     }
      environment { 
         COURSE = 'jenkins'
+        project = nginx
     }
 
     stages {
@@ -14,7 +15,8 @@ pipeline {
                 script {
                     sh """
                         echo "Building"
-                        echo "COURSE is:${COURSE}"
+                        echo "COURSE is :${COURSE}"
+                        echo "PROJECT is :${PROJECT}"
                     """
                 }
             }
