@@ -36,6 +36,7 @@ pipeline {
                 script {
                     sh """
                         echo "Deploying"
+                        sleep 5
                     """
                 }
             }
