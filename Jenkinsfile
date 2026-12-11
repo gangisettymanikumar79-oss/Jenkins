@@ -22,6 +22,7 @@ pipeline {
                     sh """
                         echo "Building"
                         echo "COURSE is :${COURSE}"
+                        sleep 5
                     """
                 }
             }
@@ -40,7 +41,6 @@ pipeline {
                 script {
                     sh """
                         echo "Deploying"
-                        sleep 5
                     """
                 }
             }
