@@ -11,6 +11,9 @@ pipeline {
         PROJECT = 'nginx'
         
     } */
+    options {
+        disableConcurrentBuilds() 
+    }
     stages {
         stage('Build') {
             steps {
