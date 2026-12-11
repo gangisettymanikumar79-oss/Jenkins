@@ -4,9 +4,9 @@ pipeline {
             label 'ROBOSHOP'
         }
     }
-    //  environment { 
-    //     COURSE = 'jenkins'
-    // }
+     environment { 
+        COURSE = 'jenkins'
+    }
 
     stages {
         stage('Build') {
