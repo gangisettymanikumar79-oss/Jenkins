@@ -6,9 +6,10 @@ pipeline {
     }
      environment { 
         COURSE = 'jenkins'
-        project = nginx
     }
-
+    environment { 
+        PROJECT = 'roboshop'
+    }
     stages {
         stage('Build') {
             steps {
