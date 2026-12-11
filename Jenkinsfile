@@ -12,7 +12,8 @@ pipeline {
         
     } */
     options {
-        disableConcurrentBuilds() 
+        disableConcurrentBuilds()
+        timeout(time: 1, unit: 'secons') 
     }
     stages {
         stage('Build') {
