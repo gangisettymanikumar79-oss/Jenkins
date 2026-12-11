@@ -7,9 +7,10 @@ pipeline {
      environment { 
         COURSE = 'jenkins'
     }
-    environment { 
-        PROJECT = 'roboshop'
-    }
+    /* environment { 
+        PROJECT = 'nginx'
+        
+    } */
     stages {
         stage('Build') {
             steps {
@@ -17,7 +18,6 @@ pipeline {
                     sh """
                         echo "Building"
                         echo "COURSE is :${COURSE}"
-                        echo "PROJECT is :${PROJECT}"
                     """
                 }
             }
